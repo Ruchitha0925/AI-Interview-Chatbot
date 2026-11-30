@@ -1,0 +1,708 @@
+/* =========================================
+   POISE — GLOBAL STYLES
+========================================= */
+
+:root {
+    --midnight: #171E2B;
+    --slate: #252F40;
+    --scallop: #DDB3A3;
+    --mist: #B8CAD5;
+    --coral: #F09A9C;
+    --ivory: #F5F0EA;
+    --white: #FFFFFF;
+
+    --serif: 'DM Serif Display', Georgia, serif;
+    --sans: 'DM Sans', sans-serif;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: var(--sans);
+    background: var(--ivory);
+    color: var(--midnight);
+    line-height: 1.6;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: var(--ivory);
+}
+
+
+.brand {
+    font-family: var(--sans);
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--midnight);
+}
+
+
+.brand span {
+    color: #C68E80;
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 38px;
+}
+
+
+.nav-links a {
+    font-size: 0.88rem;
+    color: #646A72;
+    transition: color 0.25s ease;
+}
+
+
+.nav-links a:hover {
+    color: var(--midnight);
+}
+
+
+.nav-button {
+    padding: 11px 20px;
+    border: 1px solid var(--midnight);
+    border-radius: 5px;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+
+.nav-button span {
+    margin-left: 8px;
+}
+
+
+.nav-button:hover {
+    background: var(--midnight);
+    color: var(--ivory);
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 650px;
+    padding: 100px 10%;
+
+    background: var(--midnight);
+    color: var(--ivory);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+.hero-content {
+    max-width: 850px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+
+.eyebrow {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #C99686;
+}
+
+
+.hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(3.4rem, 7vw, 5.6rem);
+    line-height: 1.08;
+    font-weight: 400;
+
+    margin: 28px 0;
+}
+
+
+.hero h1 span {
+    color: var(--scallop);
+    font-style: italic;
+}
+
+
+.hero-description {
+    max-width: 620px;
+    margin: 0 auto;
+
+    color: #C3C8D0;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    margin-top: 38px;
+}
+
+
+.primary-button {
+    padding: 15px 25px;
+
+    background: var(--scallop);
+    color: var(--midnight);
+
+    border-radius: 4px;
+    font-size: 0.88rem;
+    font-weight: 700;
+
+    transition: all 0.25s ease;
+}
+
+
+.primary-button span {
+    margin-left: 12px;
+}
+
+
+.primary-button:hover {
+    background: var(--ivory);
+    transform: translateY(-3px);
+}
+
+
+.secondary-link {
+    color: var(--ivory);
+    font-size: 0.88rem;
+
+    border-bottom: 1px solid #8C929B;
+    padding-bottom: 4px;
+}
+
+
+.hero-note {
+    margin-top: 35px;
+    color: #929BA8;
+    font-size: 0.75rem;
+    letter-spacing: 0.4px;
+}
+
+
+/* Hero decorative elements */
+
+.hero-decoration {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+
+.decorative-circle {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(221, 179, 163, 0.12);
+}
+
+
+.circle-one {
+    width: 440px;
+    height: 440px;
+    top: -270px;
+    right: -100px;
+}
+
+
+.circle-two {
+    width: 320px;
+    height: 320px;
+    bottom: -220px;
+    left: -100px;
+}
+
+
+.hero-quote {
+    display: none;
+}
+
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.intro-section {
+    padding: 115px 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+
+.intro-section h2 {
+    font-family: var(--serif);
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    font-weight: 400;
+    line-height: 1.25;
+
+    margin: 25px 0;
+}
+
+
+.intro-section h2 span {
+    color: #A77F74;
+    font-style: italic;
+}
+
+
+.intro-description {
+    max-width: 640px;
+    margin: auto;
+
+    color: #74777C;
+    font-size: 0.95rem;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   FEATURES
+========================================= */
+
+.features-section {
+    padding: 100px 9%;
+    background: #EDE7E0;
+}
+
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 30px;
+
+    margin-bottom: 50px;
+}
+
+
+.section-heading h2 {
+    font-family: var(--serif);
+    font-size: 3rem;
+    font-weight: 400;
+    margin-top: 12px;
+}
+
+
+.section-heading > p {
+    max-width: 330px;
+    color: #777A80;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+.feature-card {
+    min-height: 335px;
+    padding: 32px;
+
+    border-radius: 9px;
+    position: relative;
+
+    transition: transform 0.3s ease;
+}
+
+
+.feature-card:hover {
+    transform: translateY(-7px);
+}
+
+
+.learning-card {
+    background: var(--midnight);
+    color: var(--ivory);
+}
+
+
+.assessment-card {
+    background: var(--mist);
+    color: var(--midnight);
+}
+
+
+.feedback-card {
+    background: var(--scallop);
+    color: var(--midnight);
+}
+
+
+.feature-number {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    opacity: 0.65;
+}
+
+
+.feature-icon {
+    font-size: 2rem;
+    margin: 35px 0 15px;
+}
+
+
+.feature-card h3 {
+    font-family: var(--serif);
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+
+.feature-card p {
+    font-size: 0.84rem;
+    line-height: 1.85;
+    opacity: 0.82;
+}
+
+
+.feature-label {
+    display: block;
+    margin-top: 30px;
+
+    font-size: 0.61rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================
+   HOW IT WORKS
+========================================= */
+
+.process-section {
+    background: var(--midnight);
+    color: var(--ivory);
+
+    padding: 110px 10%;
+}
+
+
+.process-heading {
+    margin-bottom: 65px;
+}
+
+
+.process-heading h2 {
+    font-family: var(--serif);
+    font-size: clamp(2.8rem, 5vw, 4rem);
+    font-weight: 400;
+    line-height: 1.2;
+
+    margin-top: 20px;
+}
+
+
+.process-heading h2 span {
+    color: var(--scallop);
+    font-style: italic;
+}
+
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px;
+}
+
+
+.process-item {
+    border-top: 1px solid #424B59;
+    padding-top: 25px;
+}
+
+
+.process-number {
+    color: var(--coral);
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+
+.process-item h3 {
+    font-family: var(--serif);
+    font-size: 1.65rem;
+    font-weight: 400;
+
+    margin: 25px 0 15px;
+}
+
+
+.process-item p {
+    color: #B7BDC6;
+    font-size: 0.85rem;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   FINAL CALL TO ACTION
+========================================= */
+
+.cta-section {
+    padding: 110px 20px;
+    text-align: center;
+
+    background: var(--scallop);
+}
+
+
+.cta-section h2 {
+    font-family: var(--serif);
+    font-size: clamp(2.8rem, 5vw, 4.2rem);
+    font-weight: 400;
+    line-height: 1.2;
+
+    margin: 22px 0;
+}
+
+
+.cta-section h2 span {
+    color: #805E58;
+    font-style: italic;
+}
+
+
+.cta-section > p:not(.eyebrow) {
+    color: #655D5B;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+
+.cta-button {
+    display: inline-block;
+    padding: 15px 27px;
+
+    background: var(--midnight);
+    color: var(--ivory);
+
+    border-radius: 4px;
+    font-size: 0.88rem;
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+
+.cta-button span {
+    margin-left: 12px;
+}
+
+
+.cta-button:hover {
+    background: var(--slate);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    padding: 35px 9%;
+    background: #111722;
+    color: var(--ivory);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+.footer-brand {
+    color: var(--ivory);
+    font-size: 1.4rem;
+}
+
+
+.footer p {
+    color: #A7ADB7;
+    font-size: 0.78rem;
+}
+
+
+.copyright {
+    color: #777F8B;
+    font-size: 0.7rem;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .feature-card:last-child {
+        grid-column: span 2;
+    }
+
+    .process-grid {
+        gap: 25px;
+    }
+
+    .footer {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .navbar {
+        min-height: 70px;
+        padding: 0 6%;
+    }
+
+    .brand {
+        font-size: 1.4rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-button {
+        padding: 9px 13px;
+        font-size: 0.75rem;
+    }
+
+
+    .hero {
+        min-height: 590px;
+        padding: 85px 7%;
+    }
+
+    .hero h1 {
+        font-size: 3.3rem;
+    }
+
+    .hero-description {
+        font-size: 0.9rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    .intro-section {
+        padding: 85px 8%;
+    }
+
+    .intro-section h2 {
+        font-size: 2.5rem;
+    }
+
+
+    .features-section {
+        padding: 80px 7%;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .section-heading h2 {
+        font-size: 2.5rem;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card:last-child {
+        grid-column: auto;
+    }
+
+
+    .process-section {
+        padding: 85px 8%;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+
+    .cta-section {
+        padding: 85px 7%;
+    }
+
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 7%;
+    }
+
+}

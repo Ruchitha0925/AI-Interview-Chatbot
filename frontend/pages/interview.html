@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Interview | POISE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/interview.css">
+</head>
+
+<body>
+
+    <header class="navbar interview-navbar">
+
+        <a href="../index.html" class="brand">POISE<span>.</span></a>
+
+        <div class="interview-mode-label" id="modeLabel">
+            LEARNING MODE
+        </div>
+
+        <button id="endInterviewButton"
+                class="end-button"
+                type="button">
+            End interview
+        </button>
+
+    </header>
+
+
+    <main class="interview-page">
+
+        <section class="interview-header">
+
+            <p class="eyebrow">YOUR PRACTICE SESSION</p>
+
+            <h1>Think clearly. <span>Speak confidently.</span></h1>
+
+            <p id="interviewSubtitle">
+                Take a breath. POISE is here to listen.
+            </p>
+
+        </section>
+
+
+        <section class="interview-workspace voice-workspace">
+
+            <!-- Voice interview area -->
+            <div class="voice-interview-area">
+
+                <div class="voice-orb-container" id="voiceOrbContainer">
+
+                    <div class="voice-orb-ring ring-one"></div>
+                    <div class="voice-orb-ring ring-two"></div>
+
+                    <div class="voice-orb" id="voiceOrb">
+                        <div class="voice-orb-inner"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="voice-status">
+
+                    <h2 id="voiceStatus">
+                        Connecting to POISE...
+                    </h2>
+
+                    <p id="voiceStatusDescription">
+                        Preparing your voice interview.
+                    </p>
+
+                </div>
+
+
+                <!-- Microphone controls -->
+                <div class="voice-controls">
+
+                    <button id="microphoneButton"
+                            class="voice-control-button microphone-button"
+                            type="button"
+                            disabled
+                            aria-label="Mute microphone">
+
+                        <span id="microphoneIcon">🎙</span>
+
+                    </button>
+
+                </div>
+
+
+                <p class="microphone-hint" id="microphoneHint">
+                    Your microphone will be used for spoken answers.
+                </p>
+
+            </div>
+
+
+            <!-- Error messages -->
+            <p id="interviewError"
+               class="interview-error"
+               role="alert">
+            </p>
+
+
+            <!-- Completion message -->
+            <div id="completionSection"
+                 class="completion-section"
+                 hidden>
+
+                <h2>Interview completed!</h2>
+
+                <p>
+                    Your conversation is complete.
+                    Preparing your performance report...
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="interview-footer">
+
+        <span>POISE.</span>
+
+        <p>
+            Every conversation is an opportunity to improve.
+        </p>
+
+    </footer>
+
+
+    <!-- Audio playback -->
+    <audio id="interviewerAudio" autoplay></audio>
+
+
+    <script src="../js/api.js"></script>
+    <script src="../js/interview.js"></script>
+
+</body>
+
+</html>

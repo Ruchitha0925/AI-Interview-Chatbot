@@ -1,13 +1,47 @@
-# Environment variables
-.env
 
-# Python cache
+# =========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# =========================================
+.env
+.env.*
+!.env.example
+
+# =========================================
+# PYTHON CACHE
+# =========================================
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Virtual environment
+# =========================================
+# VIRTUAL ENVIRONMENTS
+# =========================================
 venv/
 .venv/
+ENV/
+env/
 
-# IDE settings
+# =========================================
+# IDE SETTINGS
+# =========================================
 .vscode/
+.idea/
+
+# =========================================
+# LOGS & TEMPORARY FILES
+# =========================================
+*.log
+*.tmp
+
+# =========================================
+# OPERATING SYSTEM FILES
+# =========================================
+.DS_Store
+Thumbs.db
+
+# =========================================
+# GENERATED TEST / COVERAGE FILES
+# =========================================
+.pytest_cache/
+.coverage
+htmlcov/

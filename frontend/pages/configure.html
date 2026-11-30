@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Configure Your Interview | POISE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/configure.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="../index.html" class="brand">POISE<span>.</span></a>
+        <a href="../index.html" class="back-link">← Back to home</a>
+    </header>
+
+    <main class="configure-page">
+
+        <section class="configure-heading">
+            <p class="eyebrow">YOUR PREPARATION, YOUR WAY</p>
+
+            <h1>Let's set the <span>stage.</span></h1>
+
+            <p>
+                A few choices before we begin.
+                Make this interview yours.
+            </p>
+        </section>
+
+        <form id="configureForm" class="configure-form">
+
+            <!-- Category -->
+            <section class="form-section">
+
+                <div class="section-title">
+                    <span class="step-number">01</span>
+
+                    <div>
+                        <h2>What are you preparing for?</h2>
+                        <p>Choose your interview category.</p>
+                    </div>
+                </div>
+
+                <div class="option-grid">
+
+                    <label class="choice-card">
+                        <input type="radio" name="category"
+                               value="technical" checked>
+
+                        <span class="choice-content">
+                            <span class="choice-icon">⌘</span>
+                            <strong>Technical</strong>
+                            <small>Concepts, coding and technical knowledge</small>
+                        </span>
+                    </label>
+
+                    <label class="choice-card">
+                        <input type="radio" name="category"
+                               value="hr">
+
+                        <span class="choice-content">
+                            <span class="choice-icon">✧</span>
+                            <strong>HR Interview</strong>
+                            <small>Communication, personality and workplace scenarios</small>
+                        </span>
+                    </label>
+
+                </div>
+
+            </section>
+
+            <!-- Mode -->
+            <section class="form-section">
+
+                <div class="section-title">
+                    <span class="step-number">02</span>
+
+                    <div>
+                        <h2>How would you like to practise?</h2>
+                        <p>Choose the experience that suits your goal.</p>
+                    </div>
+                </div>
+
+                <div class="option-grid">
+
+                    <label class="choice-card mode-card">
+                        <input type="radio" name="mode"
+                               value="learning" checked>
+
+                        <span class="choice-content">
+                            <span class="mode-tag">LEARN AS YOU GO</span>
+                            <strong>Learning Mode</strong>
+
+                            <small>
+                                Get feedback after every answer.
+                                Understand mistakes and improve along the way.
+                            </small>
+                        </span>
+                    </label>
+
+                    <label class="choice-card mode-card">
+                        <input type="radio" name="mode"
+                               value="assessment">
+
+                        <span class="choice-content">
+                            <span class="mode-tag">TEST YOURSELF</span>
+                            <strong>Assessment Mode</strong>
+
+                            <small>
+                                Complete the interview without interruptions.
+                                Receive your performance report at the end.
+                            </small>
+                        </span>
+                    </label>
+
+                </div>
+
+            </section>
+
+            <!-- Topic: Technical only -->
+            <section class="form-section" id="topicSection">
+
+                <div class="section-title">
+                    <span class="step-number">03</span>
+
+                    <div>
+                        <h2>Choose your topic.</h2>
+                        <p>Tell POISE what you'd like to focus on.</p>
+                    </div>
+                </div>
+
+                <div class="field-group">
+
+                    <label for="topic">Interview topic</label>
+
+                    <input
+                        type="text"
+                        id="topic"
+                        name="topic"
+                        placeholder="e.g. Python, Java, DBMS..."
+                        value="Python"
+                        maxlength="80"
+                        required
+                    >
+
+                    <small class="field-hint">
+                        Enter a subject or topic you want to practise.
+                    </small>
+
+                </div>
+
+            </section>
+
+            <!-- Difficulty: Technical only -->
+            <section class="form-section" id="difficultySection">
+
+                <div class="section-title">
+                    <span class="step-number">04</span>
+
+                    <div>
+                        <h2>Set your challenge.</h2>
+                        <p>Choose your technical difficulty level.</p>
+                    </div>
+                </div>
+
+                <div class="field-group">
+
+                    <label for="difficulty">Difficulty level</label>
+
+                    <select id="difficulty" name="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+
+                </div>
+
+            </section>
+
+            <!-- Question Count: Both categories -->
+            <section class="form-section">
+
+                <div class="section-title">
+                    <span class="step-number">05</span>
+
+                    <div>
+                        <h2>Choose your interview length.</h2>
+                        <p>Decide how many questions you'd like to practise.</p>
+                    </div>
+                </div>
+
+                <div class="field-group">
+
+                    <label for="questionCount">Number of questions</label>
+
+                    <input
+                        type="number"
+                        id="questionCount"
+                        name="questionCount"
+                        value="5"
+                        min="1"
+                        max="20"
+                        required
+                    >
+
+                </div>
+
+            </section>
+
+            <!-- Error -->
+            <p id="formError" class="form-error" role="alert"></p>
+
+            <!-- Submit -->
+            <div class="form-footer">
+
+                <p>
+                    Take your time. Your next step starts here.
+                </p>
+
+                <button type="submit" class="start-button">
+                    Start interview <span>→</span>
+                </button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer class="configure-footer">
+        <span>POISE.</span>
+        <p>Prepare with purpose. Present with confidence.</p>
+    </footer>
+
+    <script src="../js/config.js"></script>
+
+</body>
+</html>

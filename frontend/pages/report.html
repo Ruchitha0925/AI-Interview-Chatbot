@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interview Report | POISE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/report.css">
+</head>
+
+<body class="report-page">
+
+    <main class="report-container">
+
+        <!-- Report Header -->
+        <header class="report-header">
+            <a href="../index.html" class="report-logo">POISE<span>.</span></a>
+
+            <div class="report-header-label">
+                INTERVIEW PERFORMANCE REPORT
+            </div>
+        </header>
+
+
+        <!-- Report Hero -->
+        <section class="report-hero">
+
+            <div class="report-hero-content">
+
+                <span class="report-eyebrow">
+                    YOUR INTERVIEW RESULTS
+                </span>
+
+                <h1>
+                    Every answer is<br>
+                    a step forward.
+                </h1>
+
+                <p class="report-intro">
+                    Your interview is complete. Here's a closer look at
+                    your performance, what you did well, and where you
+                    can grow.
+                </p>
+
+                <div class="report-meta">
+                    <span id="reportTopic">Interview Topic</span>
+                    <span class="meta-divider"></span>
+                    <span id="reportMode">Learning Mode</span>
+                    <span class="meta-divider"></span>
+                    <span id="reportQuestionCount">0 Questions</span>
+                </div>
+
+            </div>
+
+            <div class="report-score-container">
+
+                <div class="score-ring" id="scoreRing">
+                    <div class="score-ring-inner">
+                        <span class="score-number" id="overallScore">--</span>
+                        <span class="score-out-of">OUT OF 10</span>
+                    </div>
+                </div>
+
+                <span class="score-caption">YOUR OVERALL SCORE</span>
+
+                <p class="score-verdict" id="scoreVerdict">
+                    Evaluating your performance
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Performance Summary -->
+        <section class="report-section summary-section">
+
+            <div class="section-heading">
+                <span class="section-index">01</span>
+
+                <div>
+                    <span class="section-eyebrow">THE BIG PICTURE</span>
+                    <h2>Performance overview</h2>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <p id="performanceSummary">
+                    Your performance summary will appear here.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Strengths and Improvements -->
+        <section class="report-section insights-section">
+
+            <div class="insight-card strengths-card">
+
+                <div class="insight-heading">
+                    <span class="insight-icon">✦</span>
+                    <div>
+                        <span class="section-eyebrow">WHAT WENT WELL</span>
+                        <h3>Your strengths</h3>
+                    </div>
+                </div>
+
+                <ul id="strengthsList" class="insight-list"></ul>
+
+            </div>
+
+
+            <div class="insight-card improvements-card">
+
+                <div class="insight-heading">
+                    <span class="insight-icon">↗</span>
+                    <div>
+                        <span class="section-eyebrow">ROOM TO GROW</span>
+                        <h3>Areas to improve</h3>
+                    </div>
+                </div>
+
+                <ul id="improvementsList" class="insight-list"></ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- Question Analysis -->
+        <section class="report-section questions-section">
+
+            <div class="section-heading">
+                <span class="section-index">02</span>
+
+                <div>
+                    <span class="section-eyebrow">A CLOSER LOOK</span>
+                    <h2>Question-by-question analysis</h2>
+                    <p class="section-description">
+                        Understand how each answer performed and how
+                        you could make it stronger.
+                    </p>
+                </div>
+            </div>
+
+            <div id="questionAnalysis" class="question-analysis">
+                <!-- Question evaluations generated by report.js -->
+            </div>
+
+        </section>
+
+
+        <!-- Communication Assessment -->
+        <section class="report-section communication-section">
+
+            <div class="section-heading">
+                <span class="section-index">03</span>
+
+                <div>
+                    <span class="section-eyebrow">BEYOND THE ANSWERS</span>
+                    <h2>Communication assessment</h2>
+                </div>
+            </div>
+
+            <div class="communication-card">
+
+                <div class="communication-score">
+                    <span id="communicationScore">--</span>
+                    <small>/ 10</small>
+                    <span class="communication-label">COMMUNICATION SCORE</span>
+                </div>
+
+                <div class="communication-details">
+
+                    <div class="communication-item">
+                        <h4>Clarity</h4>
+                        <p id="communicationClarity"></p>
+                    </div>
+
+                    <div class="communication-item">
+                        <h4>Organisation</h4>
+                        <p id="communicationOrganisation"></p>
+                    </div>
+
+                    <div class="communication-item">
+                        <h4>Limitations</h4>
+                        <p id="communicationLimitations"></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recommendations -->
+        <section class="report-section recommendations-section">
+
+            <div class="section-heading">
+                <span class="section-index">04</span>
+
+                <div>
+                    <span class="section-eyebrow">YOUR NEXT MOVE</span>
+                    <h2>A roadmap to improve</h2>
+                    <p class="section-description">
+                        Small, focused improvements can make a real
+                        difference in your next interview.
+                    </p>
+                </div>
+            </div>
+
+            <div id="recommendationsList" class="recommendations-list">
+                <!-- Recommendations generated by report.js -->
+            </div>
+
+        </section>
+
+
+        <!-- Final Verdict -->
+        <section class="final-verdict-section">
+
+            <span class="section-eyebrow">ONE LAST THOUGHT</span>
+
+            <h2>Your next interview<br>starts with what you learn today.</h2>
+
+            <p id="finalVerdict"></p>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="report-footer">
+
+            <span class="report-logo">POISE<span>.</span></span>
+
+            <span>Practice with purpose. Progress with confidence.</span>
+
+            <a href="../index.html" class="back-home-link">
+                Back to home <span>↗</span>
+            </a>
+
+        </footer>
+
+    </main>
+
+
+    <script src="../js/report.js"></script>
+
+</body>
+</html>
